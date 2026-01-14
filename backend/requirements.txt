@@ -1,0 +1,6 @@
+django
+djangorestframework
+reportlab
+opencv-python-headless
+numpy
+Pillow

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/Users/touhid/.gradle/daemon/8.2/com.example.todo_sensor.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "/Users/touhid/.gradle/daemon/8.2/com.example.todo_sensor.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.todo_sensor.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.example.todo_sensor.app-main-39:/layout/activity_main.xml"
+    }
+]
